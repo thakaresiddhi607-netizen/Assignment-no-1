@@ -1,16 +1,16 @@
-# Stakeholders
-- Student
-- Librarain
-- Admin
+# Agile Team Mini Project
+## Project Description
+This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
 
-#User Stories
-### US-2: Search Books
-As a Student, I want to search for books so that I can find study material easily.
+## Team Members 
+- Student A
+- Student B
+- Student C
+## Tools Used
+- GitHub
+- Agile Board
+- Markdown
 
-### US-2: Issue Book
-As a Student, I want to issue a book so that I can borrow it.
-
-### US-3: Add Books
-As a Librarian, I want to add books so that students can access them.
-
-### US-4
+## Branching Strategy
+- main: stable code
+- feature branches: individual features
